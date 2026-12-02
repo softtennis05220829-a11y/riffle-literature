@@ -58,5 +58,9 @@
   "2026-12-01": {
     "morning": "hillebrand-1999-biovolume",
     "evening": "microbiome-2026-drought-history"
+  },
+  "2026-12-02": {
+    "morning": "power-1990-fish-river-food-webs",
+    "evening": "takahashi-2025-ayu-fpom"
   }
 }
