@@ -70,5 +70,9 @@
   "2026-12-04": {
     "morning": "murdock-2011-flood-recovery",
     "evening": "tromboni-2026-flow-grazers"
+  },
+  "2026-12-05": {
+    "morning": "hillebrand-1999-biovolume",
+    "evening": null
   }
 }
