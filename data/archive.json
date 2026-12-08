@@ -86,5 +86,9 @@
   "2026-12-08": {
     "morning": "murdock-2011-flood-recovery",
     "evening": "zamorano-2025-biofilm-metacommunity"
+  },
+  "2026-12-09": {
+    "morning": "hillebrand-1999-biovolume",
+    "evening": null
   }
 }
