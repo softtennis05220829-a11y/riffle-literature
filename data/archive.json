@@ -102,5 +102,9 @@
   "2026-12-12": {
     "morning": "murdock-2011-flood-recovery",
     "evening": "takahashi-2025-ayu-fpom"
+  },
+  "2026-12-13": {
+    "morning": "hillebrand-1999-biovolume",
+    "evening": null
   }
 }
