@@ -106,5 +106,9 @@
   "2026-12-13": {
     "morning": "hillebrand-1999-biovolume",
     "evening": "zamorano-2025-biofilm-metacommunity"
+  },
+  "2026-12-14": {
+    "morning": "power-1990-fish-river-food-webs",
+    "evening": null
   }
 }
